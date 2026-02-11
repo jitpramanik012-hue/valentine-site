@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for Tanu (Ainoor) · vintage love</title>
+    <!-- handwritten & vintage vibes, no coding needed to insert images -->
+    <style>
+        /* retro aesthetic, soft worn paper */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f9eed9;
+            background-image: repeating-linear-gradient(45deg, rgba(200, 170, 140, 0.08) 0px, rgba(200, 170, 140, 0.08) 2px, transparent 2px, transparent 8px);
+            font-family: 'Courier New', 'Courier', 'Georgia', 'Times New Roman', serif;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #3e2c1f;
+        }
+
+        .vintage-wrapper {
+            max-width: 1100px;
+            width: 100%;
+            background: #fffcf3;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1), 0 0 0 1px #e1cfb5, 0 0 0 8px #f3e5d5, 0 0 0 10px #dbbc9e;
+            padding: 40px 30px;
+            border-radius: 2px;
+            position: relative;
+        }
+
+        /* stamp / wax seal effect */
+        .vintage-wrapper::after {
+            content: "✧  T  ✧  A  ✧  N  ✧  U  ✧";
+            position: absolute;
+            bottom: -18px;
+            right: 30px;
+            background: #dbbc9e;
+            color: #442f1f;
+            font-size: 14px;
+            letter-spacing: 6px;
+            padding: 6px 18px;
+            border-radius: 40px;
+            opacity: 0.9;
+            border: 1px dashed #7a5a44;
+            font-family: 'Courier New', monospace;
+            font-weight: 600;
+            box-shadow: 2px 2px 0 #aa8b72;
+        }
+
+        /* header – name cameo */
+        .dear-header {
+            text-align: center;
+            border-bottom: 2px solid #c9ad93;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            
+        }
+
+        .dear-header h1 {
+            font-size: 48px;
+            font-family: 'Courier New', 'Lucida Handwriting', 'Brush Script MT', cursive;
+            color: #5f3f2e;
+            text-shadow: 3px 3px 0 #e5d5c2;
+            letter-spacing: 6px;
+            word-break: break-word;
+        }
+
+        .dear-header p {
+            font-size: 22px;
+            color: #7e5a4b;
+            font-style: italic;
+            margin-top: 5px;
+            border-top: 1px dashed #c9ad93;
+            padding-top: 12px;
+            font-family: 'Georgia', serif;
+        }
+
+        /* 7 photos grid – you just replace image links */
+        .tanu-gallery {
+            margin: 50px 0 60px;
+        }
+
+        .gallery-title {
+            font-size: 20px;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            font-weight: 400;
+            background: #e7d9cc;
+            display: inline-block;
+            padding: 6px 22px;
+            border-radius: 30px;
+            color: #3b2c22;
+            border: 1px solid #a78e7a;
+            margin-bottom: 28px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .photo-grid-7 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            grid-auto-rows: minmax(160px, auto);
+        }
+
+        /* custom layout: 7 photos, vintage polaroid style */
+        .photo-item {
+            background: #fcf5e8;
+            padding: 12px 12px 22px;
+            box-shadow: 6px 8px 0 #b4947a, 0 4px 10px rgba(0,0,0,0.1);
+            border: 1px solid #ebd5bc;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.15s ease;
+        }
+
+        .photo-item:hover {
+            transform: rotate(-0.5deg);
+            box-shadow: 8px 10px 0 #9f7c64;
+        }
+
+        .photo-item img {
+    width: 100%;
+    height: auto;           /* ← NEW */
+    max-height: 220px;      /* ← NEW */
+    object-fit: contain;    /* ← NEW */
+    border: 1px solid #bb9a81;
+    filter: sepia(0.4) contrast(0.95) brightness(1.02);
+}
+        }
+
+        .caption {
+            margin-top: 10px;
+            font-size: 15px;
+            font-family: 'Courier New', monospace;
+            color: #573f31;
+            font-style: italic;
+            border-top: 1px dotted #cbb29b;
+            padding-top: 8px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* handmade letter — like vintage paper, handwriting */
+        .love-letter {
+            background: #fff9ee;
+            padding: 45px 45px 40px;
+            margin: 45px 0 20px;
+            border: 1px solid #c3a387;
+            box-shadow: inset 0 0 30px rgba(188, 152, 126, 0.2), 12px 12px 0 #ad8872;
+            position: relative;
+            font-family: 'Lucida Handwriting', 'Brush Script MT', 'Courier New', cursive;
+            line-height: 1.9;
+            color: #3f2e26;
+            font-size: 18px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><filter id="f"><feTurbulence baseFrequency="0.7" numOctaves="1"/><feColorMatrix values="0 0 0 0 0.9529 0 0 0 0 0.9098 0 0 0 0 0.8196 0 0 0 1 0"/></filter><rect width="100%25" height="100%25" filter="url(%23f)" opacity="0.1"/></svg>');
+            background-repeat: repeat;
+            background-size: 120px 120px;
+        }
+
+        .letter-wax {
+            position: absolute;
+            top: -15px;
+            left: 40px;
+            font-size: 50px;
+            color: #9e5540;
+            text-shadow: 2px 2px 0 #3f1e13;
+            opacity: 0.7;
+            transform: rotate(-15deg);
+        }
+
+        .love-letter h2 {
+            font-family: 'Courier New', monospace;
+            font-size: 32px;
+            border-bottom: 2px solid #b5967c;
+            display: inline-block;
+            padding-bottom: 6px;
+            margin-bottom: 30px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            color: #6a3f2c;
+        }
+
+        .handwriting {
+            font-size: 20px;
+            word-spacing: 6px;
+            white-space: pre-line;
+            text-align: justify;
+        }
+
+        .signature {
+            margin-top: 45px;
+            text-align: right;
+            font-size: 32px;
+            font-family: 'Brush Script MT', 'Lucida Handwriting', cursive;
+            border-top: 1px dashed #ad8a74;
+            padding-top: 25px;
+            letter-spacing: 4px;
+            color: #663f2b;
+        }
+
+        .music-corner {
+            margin-top: 30px;
+            padding: 20px 0 10px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            border-top: 2px solid #d6bfab;
+        }
+
+        .audio-box {
+            background: #eadacb;
+            padding: 10px 25px;
+            border-radius: 50px;
+            border: 1px solid #ac8b72;
+            color: #3a2c24;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 18px;
+        }
+
+        audio {
+            opacity: 0.9;
+            filter: sepia(0.6) grayscale(0.3);
+            outline: none;
+            height: 42px;
+        }
+
+        /* easy instructions: where to place 7 photos */
+        .how-to-easy {
+            background: #e4d5c3;
+            padding: 24px 30px;
+            margin-top: 30px;
+            border-left: 12px solid #926b54;
+            font-family: 'Courier New', monospace;
+            border-radius: 0 20px 20px 0;
+            color: #2e241e;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .how-to-easy strong {
+            color: #4e2b1b;
+            background: #f2e3d3;
+            padding: 2px 10px;
+        }
+
+        .how-to-easy code {
+            background: #3c2e27;
+            color: #f3dec2;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        @media (max-width: 800px) {
+            .photo-grid-7 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .vintage-wrapper {
+                padding: 30px 18px;
+            }
+        }
+        @media (max-width: 500px) {
+            .photo-grid-7 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* vintage decorative elements */
+        .small-flowers {
+            background-image: radial-gradient(#b5876e 1.2px, transparent 1.2px);
+            background-size: 18px 18px;
+            opacity: 0.2;
+            height: 20px;
+            width: 100%;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="vintage-wrapper">
+        <!-- header with her full name ✦ TANU (AINOOR) ✦ -->
+        <div class="dear-header">
+            <h1>✦ TANU ✦<br><span style="font-size: 28px;">( Ainoor )</span></h1>
+            <p>for you, with vintage heartbeats</p>
+        </div><!-- ~~~~~~~~~~ THOSE EYES - NEW WEST (MY DOWNLOADED SONG) ~~~~~~~~~~ -->
+<div style="display: flex; justify-content: flex-end; margin: 20px 30px 30px 0;">
+    <div style="background: #fcf5e8; padding: 15px 25px; border-radius: 50px; border: 2px solid #b4947a; box-shadow: 5px 5px 0 #c3a387; display: inline-flex; align-items: center; gap: 18px;">
+        <span style="font-size: 32px;">🎵💕</span>
+        <div>
+            <audio controls style="height: 45px; width: 240px;">
+                <source src="images/those-eyes.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+            <div style="font-family: 'Courier New'; font-size: 14px; color: #5a3e2b; margin-top: 5px; font-style: italic;">
+                "Those Eyes" - New West ✦ for Tanu from Subho 💕
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- ============================================= -->
+        <!--  YOUR 7 PHOTOS — just replace image sources  -->
+        <!-- ============================================= -->
+        <div class="tanu's-gallery">
+            <div class="gallery-title">📸 her<3 
+            </div>
+            <div class="photo-grid-7">
+                
+                <!-- PHOTO 1: replace src="..." with your image link/path -->
+                <div class="photo-item">
+                    <img src="/photo1.jpg" alt="Tanu & Subho 1">
+                    <div class="caption"> October<3</div>
+                </div>
+                <!-- PHOTO 2 -->
+                <div class="photo-item">
+                    <img src="/photo2.jpg" alt="Tanu & Subho 2">
+                    <div class="caption">You<3</div>
+                </div>
+                <!-- PHOTO 3 -->
+                <div class="photo-item">
+                    <img src="/photo3.jpg"alt="Tanu & Subho 3">
+                    <div class="caption">Cutieee T_T </div>
+                </div>
+                <!-- PHOTO 4 -->
+                <div class="photo-item">
+                    <img src="/photo7.jpg" alt="Tanu & Subho 4">
+                    <div class="caption">My favourite<3 </div>
+                </div>
+                <!-- PHOTO 5 -->
+                <div class="photo-item">
+                    <img src="/photo6.jpg" alt="Tanu & Subho 5">
+                    <div class="caption">stolen polaroid</div>
+                </div>
+                <!-- PHOTO 6 -->
+                <div class="photo-item">
+                    <img src="/photo5.jpg" alt="Tanu & Subho 6">
+                    <div class="caption">my heart got melted </div>
+                </div>
+                <!-- PHOTO 7 -->
+                <div class="photo-item">
+                    <img src="/photo4.jpg" alt="Tanu & Subho 7">
+                    <div class="caption">forever, tanu</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ❤️ HANDWRITTEN LOVE LETTER – vintage ink, from Subho to Tanu (Ainoor) ❤️ -->
+        <div class="love-letter">
+            <div class="letter-wax">✧ ˚₊‧⁺˖♡</div>
+            <h2>My dearest Tanu,</h2>
+            <div class="handwriting">
+                My Ainoor, my light, 
+                from the moment you walked into my world, everything turned soft, sepia, and beautiful — like an old photograph found in a dusty bookstore. 
+                
+                I still remember the first time I heard your name. Tanu. Ainoor. It sounded like poetry, like vintage lace, like a melody I wanted to hear forever. 
+                
+                These seven photos hold only a glimpse of the universe you are. But my heart carries thousands more. Your laughter, the way your eyes shine when you talk about your dreams, the quiet moments only we know — they live in me like old letters, tied with silk ribbon. 
+                
+                I built this little corner of the internet just for you. With sepia tones, old paper, and my clumsy, honest love. No code can capture how your presence makes my world more tender. 
+                
+                You are my favourite aesthetic, my vintage daydream, my Tanu. 
+                Always, only you.
+            </div>
+            <div class="signature">
+                Yours, <br>Subho ✍️
+            </div>
+        </div>
+
+
